@@ -110,7 +110,7 @@ export function CalendarHeatmap({ data }: CalendarHeatmapProps) {
 
       <CardContent>
         {/* Heatmap grid */}
-        <div className="overflow-x-auto pb-4 -mx-2 px-2" style={{ WebkitOverflowScrolling: "touch" }}>
+        <div className="w-full overflow-x-auto touch-pan-x pb-4 -mx-2 px-2 hide-scrollbar" style={{ WebkitOverflowScrolling: "touch" }}>
           <div
             data-heatmap-grid
             className="relative"

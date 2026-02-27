@@ -228,9 +228,9 @@ export default function HomePage() {
 
   return (
     <main className="min-h-screen bg-background">
-      {/* Header */}
-      <header className="border-b border-border bg-card/50 backdrop-blur-sm sticky top-0 z-50">
-        <div className="container mx-auto flex items-center justify-between px-4 sm:px-6 py-4">
+      {/* Header — Glassmorphism sticky bar */}
+      <header className="sticky top-0 z-50 w-full bg-background/80 backdrop-blur-md border-b border-border shadow-sm">
+        <div className="container mx-auto flex items-center justify-between px-4 sm:px-6 pt-4 pb-2">
           <div className="flex items-center gap-3">
             <div className="rounded-lg bg-blue-500/20 p-2">
               <BarChart3 className="h-6 w-6 text-blue-400" />
@@ -322,7 +322,7 @@ export default function HomePage() {
 
             {/* ── Tabbed Command Center ─────────────────────────── */}
             <Tabs defaultValue="overview" className="space-y-2">
-              <TabsList className="sticky top-[73px] z-40">
+              <TabsList className="sticky top-[57px] z-40 grid w-full grid-cols-2 gap-1 md:inline-flex md:w-auto md:grid-cols-none">
                 <TabsTrigger value="overview">
                   📊 Overview
                 </TabsTrigger>

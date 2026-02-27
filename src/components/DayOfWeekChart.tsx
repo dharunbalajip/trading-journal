@@ -70,8 +70,8 @@ export function DayOfWeekChart({ data }: DayOfWeekChartProps) {
         <CalendarDays className="h-5 w-5 text-blue-400" />
       </CardHeader>
       <CardContent>
-        <div className="overflow-x-auto pb-2 -mx-2 px-2" style={{ WebkitOverflowScrolling: "touch" }}>
-        <div className="h-[320px] w-full min-w-[400px]">
+        <div className="overflow-x-auto pb-2 -mx-2 px-2 hide-scrollbar" style={{ WebkitOverflowScrolling: "touch" }}>
+        <div className="h-[240px] md:h-[320px] w-full min-w-[400px]">
           <ResponsiveContainer width="100%" height="100%">
             <BarChart
               data={shortDay}

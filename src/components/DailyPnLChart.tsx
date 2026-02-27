@@ -56,8 +56,8 @@ export function DailyPnLChart({ data }: DailyPnLChartProps) {
         <BarChart3 className="h-5 w-5 text-blue-400" />
       </CardHeader>
       <CardContent>
-        <div className="overflow-x-auto pb-2 -mx-2 px-2" style={{ WebkitOverflowScrolling: "touch" }}>
-        <div className="h-[350px] w-full min-w-[500px]">
+        <div className="overflow-x-auto pb-2 -mx-2 px-2 hide-scrollbar" style={{ WebkitOverflowScrolling: "touch" }}>
+        <div className="h-[250px] md:h-[350px] w-full min-w-[500px]">
           <ResponsiveContainer width="100%" height="100%">
             <BarChart
               data={data}

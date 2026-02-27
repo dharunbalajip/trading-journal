@@ -58,9 +58,10 @@ export function OvertradingScatter({ data }: OvertradingScatterProps) {
         </div>
       </CardHeader>
       <CardContent>
-        <div className="overflow-x-auto pb-2 -mx-2 px-2" style={{ WebkitOverflowScrolling: "touch" }}>
+        <div className="overflow-x-auto pb-2 -mx-2 px-2 hide-scrollbar" style={{ WebkitOverflowScrolling: "touch" }}>
         <div className="min-w-[500px]">
-        <ResponsiveContainer width="100%" height={380}>
+        <div className="h-[260px] md:h-[380px]">
+        <ResponsiveContainer width="100%" height="100%">
           <ScatterChart margin={{ top: 20, right: 30, left: 10, bottom: 10 }}>
             <CartesianGrid
               strokeDasharray="3 3"
@@ -129,6 +130,7 @@ export function OvertradingScatter({ data }: OvertradingScatterProps) {
             </Scatter>
           </ScatterChart>
         </ResponsiveContainer>
+        </div>
         </div>
         </div>
       </CardContent>

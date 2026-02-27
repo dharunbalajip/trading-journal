@@ -61,9 +61,10 @@ export function PositionSizeChart({ data }: PositionSizeChartProps) {
         <p className="text-xs text-muted-foreground mb-4">
           How your P&L and win rate change across different trade quantities
         </p>
-        <div className="overflow-x-auto pb-2 -mx-2 px-2" style={{ WebkitOverflowScrolling: "touch" }}>
+        <div className="overflow-x-auto pb-2 -mx-2 px-2 hide-scrollbar" style={{ WebkitOverflowScrolling: "touch" }}>
         <div className="min-w-[500px]">
-        <ResponsiveContainer width="100%" height={340}>
+        <div className="h-[250px] md:h-[340px]">
+        <ResponsiveContainer width="100%" height="100%">
           <ComposedChart
             data={data}
             margin={{ top: 10, right: 20, left: 10, bottom: 0 }}
@@ -149,6 +150,7 @@ export function PositionSizeChart({ data }: PositionSizeChartProps) {
             />
           </ComposedChart>
         </ResponsiveContainer>
+        </div>
         </div>
         </div>
       </CardContent>

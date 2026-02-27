@@ -139,8 +139,8 @@ export function PremiumTierMatrix({ data }: PremiumTierMatrixProps) {
         </div>
 
         {/* Bar chart */}
-        <div className="overflow-x-auto pb-2 -mx-2 px-2" style={{ WebkitOverflowScrolling: "touch" }}>
-        <div className="h-[280px] w-full min-w-[400px]">
+        <div className="overflow-x-auto pb-2 -mx-2 px-2 hide-scrollbar" style={{ WebkitOverflowScrolling: "touch" }}>
+        <div className="h-[220px] md:h-[280px] w-full min-w-[400px]">
           <ResponsiveContainer width="100%" height="100%">
             <BarChart
               data={data}
